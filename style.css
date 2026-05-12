@@ -1,0 +1,438 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-decoration: none;
+    scroll-behavior: smooth;
+    transition: 0.5s;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+     background: linear-gradient(90deg,  rgb(53, 44, 44), rgb(12, 11, 11));
+}
+
+header{
+    position: fixed;
+    background: linear-gradient(45deg, rgb(59, 58, 58), rgb(15, 15, 15));
+    width: 100%;
+    padding: 10px 60px;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1;
+}
+
+header > span > b{
+    color: white;
+    font-size: 23px;
+}
+
+header > nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+header > nav > a{
+    font-size: 16px;
+    color: white;
+}
+
+header > nav > a > img{
+    display: none;
+}
+
+header > nav > a:hover{
+    color: darkorange;
+}
+
+header > button{
+    display: none;
+}
+
+.resume_2
+{
+    display: none;
+}
+main{
+    width: 100%;
+    height: fit-content;
+    display: flex ;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+main > .main-header{
+    margin-top: 70px;
+    width: 100%;
+    height: 500px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 120px;
+}
+
+.main-header > img{
+    width: 330px;
+    height: 330px;
+    border-radius: 50%;
+     object-fit: cover;
+    box-shadow: 0 8px 16px rgba(0,0,0.07);
+     border: 8px solid white;
+}
+
+.main-header > span{
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 16px;
+    
+}
+
+.main-header > span > h2{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.main-header > span > div{
+    display: flex;
+}
+
+.main-header > span > p{
+    font-size: 15px;
+    color: white;
+}
+
+.main-header > span > a{
+    border: 2px solid white;
+    padding: 10px 30px;
+    color: black;
+    background-color: white;
+    border-radius: 25px;
+}
+
+.main-header > span > a:hover{
+    background-color: black;
+    color: white;
+    border: 2px solid black;
+}
+
+.main-header > span > p > a{
+    color: orangered;
+}
+
+.hello{
+    color: white;
+    font-size: 38px;
+}
+
+.my-name{
+    font-size: 45px;
+    color: rgb(179, 177, 177);
+}
+
+#typing{
+    font-size: 25px;
+    color: rgb(236, 233, 233);
+}
+.cursor{
+    animation-name: blink;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    font-size: 25px;
+    color: rgb(236, 233, 233);
+}
+
+.skills{
+    width: 100%;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    padding: 20px 40px;
+}
+
+.skills > h1{
+    font-size: 35px;
+    color: rgb(179, 177, 177);
+}
+
+.skills > h1 > b{
+    color: rgb(236, 233, 233);
+}
+
+.skills-card{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 60px;
+    opacity: 0;
+    transform: translateX(100px);
+    animation: slideInRight 0.5s ease-out forwards;
+    cursor: pointer;
+}
+
+
+.skills-card:nth-child(2){
+    animation-delay: 0.1s;
+}
+.skills-card:nth-child(3){
+    animation-delay: 0.2s;
+}
+
+.skills-card > div{
+    width: 27%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    border: 2px solid whitesmoke;
+    padding: 20px 30px;
+    background-color: whitesmoke;
+    border-radius: 14px;
+    gap: 9px;
+}
+
+.skills-card > div > img{
+width: 55px;
+}
+
+.skills-card > div > b{
+    color: black;
+    font-size: 24px;
+}
+
+.projects_1 {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.projects_1 > h1{
+    font-size: 35px;
+    color: rgb(179, 177, 177);
+}
+
+.projects_1 > h1 > b{
+    color: rgb(236, 233, 233);
+}
+
+
+.projects{
+    width: 100%;
+    height: 70%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 45px;
+    padding: 20px;
+    
+}
+
+.project-card{
+    width: 100%;
+    flex: 0 1 300px;
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 4px 10px rgba(0,0,0.1);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+
+
+.card-image img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-body{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    gap: 12px;
+}
+
+.card-body > h3{
+    font-size: 25px;
+    color: black;
+
+}
+
+.card-body > p{
+    font-size: 18px;
+    font-style: italic;
+}
+.card-body > a{
+    width: 50%;
+    border: 2px solid blue;
+    padding: 8px 18px;
+    border-radius: 8px;
+    background-color: blue;
+    color: white;
+}
+
+.contact-me{
+    width: 100%;
+    height: 800px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+}
+
+.contact-me > h1{
+    font-size: 35px;
+    color: rgb(179, 177, 177);
+}
+
+.contact-me > h1 > b{
+    color: white;
+}
+
+.contact-me > form{
+        background: linear-gradient(90deg,  rgb(53, 44, 44), rgb(12, 11, 11));
+
+    width: 55%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid ;
+    padding: 40px 0;
+    gap: 8px;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0,0,0.4);
+}
+
+.contact-me > form > label{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding: 10px 40px;
+    gap: 5px;
+}
+
+.contact-me > form > label > b{
+      color: white;
+}
+
+.contact-me > form > label > input,textarea{
+    width: 65%;
+    height: 35px;
+    padding: 10px 30px;
+    
+}
+
+.contact-me > form > label > input,textarea:focus{
+    color: orangered;
+}
+.contact-me > form > button{
+    width: 30%;
+    padding: 10px 20px;
+    border: none;
+    display: flex;
+    color: rgb(179, 177, 177);
+    font-size: 25px;
+    align-self: flex-end;
+    cursor: pointer;
+    background-color: rgb(34, 29, 29);
+
+}
+
+
+
+footer{
+    width: 100%;
+    height: 240px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    background-color: black;
+}
+
+footer > h3{
+    font-size: 33px;
+      color: rgb(179, 177, 177);
+}
+
+footer > h3 > b{
+     color: rgb(236, 233, 233);
+}
+
+footer > span{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+footer > span > a{
+   width: 35px;
+    height: 35px;
+    padding: 10px 30px;
+}
+
+footer > span > a > img{
+    width: 45px;
+    height: 45px;
+    border: 2px dashed orangered;
+    border-radius: 50%;
+    padding: 10px;
+
+}
+
+footer >  p{
+    margin-top: 10px;
+    font-size: 9px;
+    color: white;
+}
+
+
+@keyframes blink {
+    0%, 50%, 100%{
+        opacity: 1;
+    }
+
+    25%, 75%{
+        opacity: 0;
+    }
+}
+
+@keyframes slideInRight {
+    to{
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+
+
